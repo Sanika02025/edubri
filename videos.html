@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Videos</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="topbar">
+  <h2>🎥 Video Learning</h2>
+</header>
+
+<!-- SUBJECT TABS -->
+<div class="tabs">
+  <button onclick="loadSubject('maths')">Maths</button>
+  <button onclick="loadSubject('english')">English</button>
+</div>
+
+<!-- CLASS TABS -->
+<div class="tabs">
+  <button onclick="loadClass(1)">Class 1</button>
+  <button onclick="loadClass(2)">Class 2</button>
+  <button onclick="loadClass(3)">Class 3</button>
+</div>
+
+<!-- VIDEO SECTION -->
+<div class="video-box">
+
+  <video id="videoPlayer" controls></video>
+
+  <h3 id="title">Addition Basics</h3>
+
+  <p id="summary"></p>
+
+  <button onclick="speakSummary()">🔊 Listen Summary</button>
+
+</div>
+
+<script src="js/videos.js"></script>
+</body>
+</html>
