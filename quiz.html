@@ -7,26 +7,40 @@
 
 <body>
 
-<header>
+<header class="topbar">
   <h2>🧠 Quiz Game</h2>
 </header>
 
-<div class="container">
+<!-- SUBJECT TABS -->
+<div class="tabs">
+  <button onclick="loadQuizSubject('maths')">Maths</button>
+  <button onclick="loadQuizSubject('english')">English</button>
+</div>
 
-  <h3 id="question">What is 2 + 2?</h3>
+<!-- CLASS TABS -->
+<div class="tabs">
+  <button onclick="loadQuizClass(1)">Class 1</button>
+  <button onclick="loadQuizClass(2)">Class 2</button>
+  <button onclick="loadQuizClass(3)">Class 3</button>
+</div>
+
+<div class="container" style="flex-direction: column; align-items: center;">
+
+  <div class="progress">
+    <div id="bar"></div>
+  </div>
+
+  <h3 id="question" style="text-align: center; max-width: 800px; padding: 20px;">Loading...</h3>
 
   <div class="options">
-  <button onclick="answer(0)"></button>
-  <button onclick="answer(1)"></button>
-  <button onclick="answer(2)"></button>
-  <button onclick="answer(3)"></button>
-</div>
+    <button onclick="answer(0)"></button>
+    <button onclick="answer(1)"></button>
+    <button onclick="answer(2)"></button>
+    <button onclick="answer(3)"></button>
+  </div>
 
-  <h3 id="result"></h3>
+  <h3 id="result" style="text-align: center;"></h3>
 
-</div>
-<div class="progress">
-  <div id="bar"></div>
 </div>
 
 <script src="js/quiz.js"></script>

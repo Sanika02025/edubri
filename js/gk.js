@@ -1,22 +1,34 @@
-document.addEventListener("DOMContentLoaded", () => {
-  let q = document.getElementById("quote");
+const facts = [
+  { q: "Capital of India?", a: "New Delhi" },
+  { q: "Planet we live on?", a: "Earth" },
+  { q: "Largest animal?", a: "Blue Whale" },
+  { q: "Sun is a?", a: "Star" },
+  { q: "5 + 5 = ?", a: "10" },
+  { q: "Color of sky?", a: "Blue" },
+  { q: "Spider has how many legs?", a: "8" }
+];
 
-  if (q) {
-    const quotes = [
-      "Learning never stops!",
-      "Be curious every day!",
-      "Small steps lead to big success!"
-    ];
+let current = {};
 
-    let day = new Date().getDate();
-    q.innerText = quotes[day % quotes.length];
-  }
-});
+function loadFact() {
+  let i = Math.floor(Math.random() * facts.length);
+  current = facts[i];
 
-function flip(card) {
-  card.classList.toggle("flipped");
+  document.getElementById("gk-front").innerText = current.q;
+  document.getElementById("gk-back").innerText = current.a;
+}
+
+function flipCard() {
+  document.getElementById("gk-card").classList.toggle("flipped");
+}
+
+function nextFact() {
+  document.getElementById("gk-card").classList.remove("flipped");
+  setTimeout(loadFact, 300);
 }
 
 function speak(text) {
   speechSynthesis.speak(new SpeechSynthesisUtterance(text));
 }
+
+document.addEventListener("DOMContentLoaded", loadFact);

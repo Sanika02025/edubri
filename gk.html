@@ -7,22 +7,24 @@
 
 <body>
 
-<header>
-  <h2>🃏 GK Flip Cards</h2>
+<header class="topbar">
+  <h2>🃏 Endless GK Facts</h2>
 </header>
 
-<p id="quote"></p>
-<div class="container">
 
-  <div class="flip-card" onclick="flip(this)">
+<div class="container" style="flex-direction: column; align-items: center;">
+
+  <p id="quote">Tap the card to reveal the answer!</p>
+
+  <div class="flip-card" id="gk-card" onclick="flipCard()">
     <div class="inner">
-      <div class="front">What animal barks?</div>
-      <div class="back">Dog 🐶</div>
+      <div class="front" id="gk-front">Loading fact...</div>
+      <div class="back" id="gk-back">Wait for it...</div>
     </div>
   </div>
 
-  <button onclick="speak('Dog is the animal that barks')">
-    🔊 Listen Answer
+  <button onclick="nextFact()" id="next-btn" style="margin-top: 30px;">
+    ➡️ Load Next Fact!
   </button>
 
 </div>
