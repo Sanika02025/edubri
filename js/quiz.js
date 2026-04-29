@@ -21,16 +21,16 @@ const quizData = {
 
   english: {
     1: [
-      { q: "A for ?", options: ["Apple","Ball","Cat","Dog"], answer: 0 },
-      { q: "B for ?", options: ["Ball","Apple","Cat","Dog"], answer: 0 },
-      { q: "C for ?", options: ["Dog","Cat","Apple","Bat"], answer: 1 },
-      { q: "D for ?", options: ["Dog","Egg","Fish","Goat"], answer: 0 },
-      { q: "E for ?", options: ["Elephant","Dog","Cat","Ant"], answer: 0 }
+      { q: "Which is a noun?", options: ["Run", "Apple", "Fast", "Jump"], answer: 1 },
+      { q: "Is 'Dog' a person, place, or thing?", options: ["Thing", "Place", "Person", "Action"], answer: 0 },
+      { q: "Identify the noun:", options: ["Happy", "Sad", "Table", "Quick"], answer: 2 },
+      { q: "Which word is a place?", options: ["School", "Eat", "Blue", "Tall"], answer: 0 },
+      { q: "Find the person noun:", options: ["Car", "Teacher", "Pen", "Book"], answer: 1 }
     ],
     2: [
-      { q: "Choose noun:", options: ["Run","Table","Quickly","Happy"], answer: 1 },
-      { q: "Opposite of Hot?", options: ["Warm","Cold","Heat","Fire"], answer: 1 },
-      { q: "He ___ playing.", options: ["is","are","am","be"], answer: 0 }
+      { q: "What is 'Cat'?", options: ["Noun", "Verb", "Color", "Number"], answer: 0 },
+      { q: "Which of these is NOT a noun?", options: ["Chair", "Sing", "Pencil", "Hat"], answer: 1 },
+      { q: "Choose the proper noun:", options: ["park", "dog", "London", "ball"], answer: 2 }
     ]
   }
 };

@@ -17,8 +17,8 @@ const videos = {
 
   english: {
     1: {
-      title: "English Alphabets",
-      file: "videos/english/alphabets.mp4",
+      title: "English Nouns Basics",
+      file: "videos/english/eng1.mp4",
       summary: "A for Apple, B for Ball, C for Cat, D for Dog."
     },
     2: {
